@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img" aria-labelledby="title description">
+  <title id="title">Burak Çetin, Senior Software Engineer</title>
+  <desc id="description">Robotics, distributed systems and cloud engineering. Animated data packets connect robotics, software and cloud systems.</desc>
+  <style><![CDATA[
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  ]]></style>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#08111f"/>
+      <stop offset=".62" stop-color="#0e1e32"/>
+      <stop offset="1" stop-color="#112c3c"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2dd4bf" stop-opacity=".2"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9ab6d3" stroke-opacity=".06"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="350" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="352" fill="url(#background)"/>
+    <rect width="1200" height="352" fill="url(#grid)"/>
+    <ellipse cx="965" cy="170" rx="360" ry="260" fill="url(#glow)"/>
+    <path d="M0 0H1200" stroke="url(#accent)" stroke-width="8"/>
+    <g class="motion">
+      <path d="M-240 4H-20" stroke="#d4ffff" stroke-width="7" stroke-linecap="round" opacity=".72">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="1450 0" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.73;.73;0" keyTimes="0;.12;.88;1" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g fill="none" stroke="#7eaace" stroke-opacity=".11">
+      <circle cx="979" cy="176" r="152"/>
+      <circle cx="979" cy="176" r="192"/>
+      <circle cx="979" cy="176" r="234"/>
+      <path d="M659 70h40l25 25m-65 188h40l25-25"/>
+    </g>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="54" y="67" font-size="18" font-weight="600" letter-spacing="3.3" fill="#67e8d2">SENIOR SOFTWARE ENGINEER</text>
+      <text x="50" y="146" font-size="72" font-weight="750" letter-spacing="-2.5" fill="#f1f5f9">Burak Çetin</text>
+      <rect x="55" y="171" width="75" height="4" rx="2" fill="url(#accent)"/>
+      <text x="54" y="217" font-size="25" fill="#d2e0ec">Robotics · Distributed Systems</text>
+      <text x="54" y="252" font-size="25" fill="#d2e0ec">Cloud &amp; Data Engineering</text>
+      <rect x="54" y="280" width="262" height="44" rx="22" fill="#132a3c" stroke="#2b4a61"/>
+      <circle cx="77" cy="302" r="4" fill="#5eead4"/>
+      <text x="92" y="308" font-size="17" font-weight="600" fill="#a5f3e7">8+ years of experience</text>
+      <rect x="332" y="280" width="168" height="44" rx="22" fill="#132a3c" stroke="#2b4a61"/>
+      <circle cx="355" cy="302" r="4" fill="#82baff"/>
+      <text x="370" y="308" font-size="17" font-weight="600" fill="#cae3ff">Design first</text>
+      <g aria-label="Netherlands">
+        <rect x="516" y="280" width="68" height="44" rx="22" fill="#132a3c" stroke="#2b4a61"/>
+        <rect x="534" y="292" width="32" height="20" rx="3" fill="#fff"/>
+        <path d="M537 292h26a3 3 0 0 1 3 3v4h-32v-4a3 3 0 0 1 3-3z" fill="#AE1C28"/>
+        <path d="M534 305h32v4a3 3 0 0 1-3 3h-26a3 3 0 0 1-3-3z" fill="#21468B"/>
+      </g>
+    </g>
+    <!-- Connected components: static content remains readable without motion. -->
+    <g stroke="#3c7287" stroke-width="2" fill="none">
+      <path d="M798 100H842Q856 100 856 114V162Q856 176 870 176H903"/>
+      <path d="M798 252H842Q856 252 856 238V190Q856 176 870 176H903"/>
+      <path d="M1039 176H1097"/>
+    </g>
+    <g class="motion" stroke="#4fd1c5" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="4 12" opacity=".75">
+      <path d="M798 100H842Q856 100 856 114V162Q856 176 870 176H903"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="3s" repeatCount="indefinite"/></path>
+      <path d="M798 252H842Q856 252 856 238V190Q856 176 870 176H903"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="4s" repeatCount="indefinite"/></path>
+      <path d="M1039 176H1097"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="2.5s" repeatCount="indefinite"/></path>
+    </g>
+    <g class="motion">
+      <g opacity="0">
+        <circle r="8" fill="#60a5fa" opacity=".15"/><circle r="4" fill="#93c5fd"/>
+        <animateMotion path="M798 100H842Q856 100 856 114V162Q856 176 870 176H903" dur="3.2s" begin="0.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="3.2s" begin="0.2s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="8" fill="#2dd4bf" opacity=".18"/><circle r="4" fill="#99f6e4"/>
+        <animateMotion path="M798 252H842Q856 252 856 238V190Q856 176 870 176H903" dur="3.8s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="3.8s" begin="1s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="8" fill="#2dd4bf" opacity=".18"/><circle r="4" fill="#ccfbf1"/>
+        <animateMotion path="M1039 176H1097" dur="2.1s" begin=".7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="2.1s" begin=".7s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="856" cy="176" r="5" fill="#5eead4" opacity=".7">
+        <animate attributeName="r" values="4;8;4" dur="3.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".4;.15;.4" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g transform="translate(686 66)">
+      <rect width="112" height="68" rx="12" fill="#12263c" stroke="#3a617d"/>
+      <g transform="translate(44 10)" stroke="#82baff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="4" width="24" height="18" rx="4"/><path d="M7 12h1m8 0h1M12 4V0M-4 12H0m24 0h4"/></g>
+      <text x="56" y="52" text-anchor="middle" fill="#cfe2f3" font-size="16" font-family="Inter,Segoe UI,Arial,sans-serif">Robotics</text>
+    </g>
+    <g transform="translate(686 218)">
+      <rect width="112" height="68" rx="12" fill="#12263c" stroke="#3a617d"/>
+      <g transform="translate(44 11)" stroke="#82baff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 0 12l7 8M17 4l7 8-7 8M14 2 10 22"/></g>
+      <text x="56" y="52" text-anchor="middle" fill="#cfe2f3" font-size="16" font-family="Inter,Segoe UI,Arial,sans-serif">Software</text>
+    </g>
+    <g transform="translate(903 121)">
+      <rect width="136" height="110" rx="18" fill="#132b3b" stroke="#55b5b3" stroke-width="1.5"/>
+      <rect class="motion" x="-4" y="-4" width="144" height="118" rx="22" fill="none" stroke="#5eead4" stroke-width="2" opacity=".05">
+        <animate attributeName="opacity" values=".05;.38;.05" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <g fill="#79e6d5">
+        <circle cx="46" cy="33" r="4"/>
+        <circle cx="90" cy="33" r="4"/>
+        <circle cx="68" cy="58" r="5"/>
+      </g>
+      <path d="M46 33H90L68 58Z" stroke="#67e8d2" stroke-width="2" fill="none"/>
+      <text x="68" y="87" text-anchor="middle" fill="#d2fff5" font-size="16" font-weight="600" font-family="Inter,Segoe UI,Arial,sans-serif">Systems</text>
+    </g>
+    <g transform="translate(1097 147)">
+      <rect width="77" height="58" rx="11" fill="#122e3d" stroke="#447c88"/>
+      <g transform="translate(22 11)" fill="none" stroke="#6ee7d2" stroke-width="2" stroke-linecap="round"><path d="M5 22a7 7 0 0 1-1-14 10 10 0 0 1 19 2 6 6 0 1 1 3 12z"/></g>
+      <text x="38.5" y="49" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" fill="#bbf7e9" font-size="13">Cloud</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="350" rx="22" stroke="#34536b" fill="none"/>
+</svg>
